@@ -1,0 +1,98 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background with your mansion image */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.6)),
+        url("../static/theone.webp") no-repeat center center / cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+}
+
+/* Container */
+.main-container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Glassmorphism card */
+.glass-card {
+    max-width: 520px;
+    width: 100%;
+    padding: 32px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+}
+
+/* Title */
+.title {
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 22px;
+}
+
+/* Labels */
+label {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+/* Inputs */
+input {
+    border-radius: 10px !important;
+    border: none !important;
+}
+
+/* Predict Button */
+.predict-btn {
+    background: linear-gradient(135deg, #c9a24d, #8b6f2f);
+    border: none;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 14px;
+    color: white;
+}
+
+.predict-btn:hover {
+    opacity: 0.9;
+}
+
+/* Result box */
+.result-box {
+    margin-top: 24px;
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* Footer */
+.footer-text {
+    margin-top: 16px;
+    font-size: 12px;
+    text-align: center;
+    opacity: 0.85;
+}
